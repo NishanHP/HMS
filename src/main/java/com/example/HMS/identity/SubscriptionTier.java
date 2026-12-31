@@ -1,6 +1,6 @@
 package com.example.HMS.identity;
 
 public enum SubscriptionTier {
-    PREMIUM,
+    PREMIER,
     STANDARD
 }
